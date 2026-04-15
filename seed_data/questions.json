@@ -1,0 +1,1202 @@
+[
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you had to prioritize features under tight constraints. How did you decide what to cut?",
+    "follow_up_hint": "Probe for the prioritization framework used and how stakeholders reacted to cuts",
+    "rubric": {
+      "clarity": "Candidate explains the constraints clearly and sets context",
+      "depth": "Describes specific framework (RICE, MoSCoW, etc.) and measurable outcome",
+      "structure": "Uses STAR or similar structure",
+      "relevance": "Directly addresses prioritization, not just decision-making in general"
+    },
+    "difficulty": 3,
+    "tags": ["prioritization", "tradeoffs", "stakeholder-management"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time when you used data to change a product decision you or your team had already made.",
+    "follow_up_hint": "Ask what specific data changed their mind and what was the impact",
+    "rubric": {
+      "clarity": "Clearly identifies the original decision and the data that challenged it",
+      "depth": "Explains the metrics, data source, and how they convinced the team",
+      "structure": "Logical before/after narrative",
+      "relevance": "Shows data-driven mindset, not opinion-driven"
+    },
+    "difficulty": 3,
+    "tags": ["data-driven", "decision-making", "metrics"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a project where you had to align multiple stakeholders who had conflicting priorities. What did you do?",
+    "follow_up_hint": "Probe for specific stakeholders and the specific conflict, not just a generic negotiation story",
+    "rubric": {
+      "clarity": "Identifies who the stakeholders were and what each wanted",
+      "depth": "Explains the specific alignment approach and outcome",
+      "structure": "Clear conflict → action → resolution arc",
+      "relevance": "Demonstrates cross-functional influence without authority"
+    },
+    "difficulty": 4,
+    "tags": ["stakeholder-management", "alignment", "influence"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Give me an example of a product feature or initiative that failed. What happened and what did you learn?",
+    "follow_up_hint": "If they only list external factors, push for what they personally could have done differently",
+    "rubric": {
+      "clarity": "Describes what the feature was and what failure means in measurable terms",
+      "depth": "Shows self-awareness and concrete lessons extracted",
+      "structure": "Does not shy away from accountability",
+      "relevance": "Demonstrates learning orientation and resilience"
+    },
+    "difficulty": 4,
+    "tags": ["failure", "learning", "resilience"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time you had to ship something you personally disagreed with. How did you handle it?",
+    "follow_up_hint": "Ask how they ensured quality and motivation despite personal disagreement",
+    "rubric": {
+      "clarity": "Clear about what they disagreed with and why",
+      "depth": "Shows professional maturity and follow-through",
+      "structure": "Voices dissent appropriately, then commits",
+      "relevance": "Shows ability to separate personal opinion from team goals"
+    },
+    "difficulty": 3,
+    "tags": ["disagreement", "professionalism", "execution"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about the most complex product problem you've ever had to untangle. How did you approach it?",
+    "follow_up_hint": "Probe for the specific complexity — technical, organizational, or market — and how they decomposed it",
+    "rubric": {
+      "clarity": "Sets up the complexity clearly without jargon",
+      "depth": "Explains their problem-solving framework and the steps taken",
+      "structure": "Methodical breakdown of a multi-faceted problem",
+      "relevance": "Demonstrates systems thinking at scale"
+    },
+    "difficulty": 5,
+    "tags": ["complexity", "problem-solving", "systems-thinking"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Describe a time you set a product vision that others initially didn't believe in. How did you build buy-in?",
+    "follow_up_hint": "Ask what specific evidence or narrative turned skeptics into supporters",
+    "rubric": {
+      "clarity": "Articulates the vision and the skepticism clearly",
+      "depth": "Explains the specific persuasion strategy and evidence used",
+      "structure": "Shows leadership through influence, not authority",
+      "relevance": "Demonstrates strategic vision and internal evangelism"
+    },
+    "difficulty": 5,
+    "tags": ["vision", "leadership", "buy-in"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about a time you had to say no to a high-priority feature request from an important stakeholder. How did you navigate that?",
+    "follow_up_hint": "Probe for how they maintained the relationship while enforcing prioritization",
+    "rubric": {
+      "clarity": "Explains the context and why the request conflicted with priorities",
+      "depth": "Shows a principled approach with alternatives offered",
+      "structure": "Respectful pushback with data and strategy",
+      "relevance": "Demonstrates backbone and stakeholder management simultaneously"
+    },
+    "difficulty": 4,
+    "tags": ["saying-no", "prioritization", "stakeholder-management"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Give me an example of how you built a culture of user empathy in your team.",
+    "follow_up_hint": "Ask for specific rituals or practices they introduced and how they measured empathy improvement",
+    "rubric": {
+      "clarity": "Describes the starting state and what culture issue they were solving",
+      "depth": "Specific practices: user research rituals, listening sessions, metrics",
+      "structure": "Shows intentional culture design, not accidental",
+      "relevance": "Demonstrates user-centricity beyond just doing user research"
+    },
+    "difficulty": 4,
+    "tags": ["user-empathy", "culture", "team-building"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about a time you made a resource allocation decision under significant uncertainty. What was your process?",
+    "follow_up_hint": "Ask what assumptions they validated first and how they de-risked the allocation",
+    "rubric": {
+      "clarity": "Quantifies the uncertainty and the stakes involved",
+      "depth": "Explains how they structured the decision despite lack of information",
+      "structure": "Assumption-driven decision framework clearly shown",
+      "relevance": "Demonstrates judgment under ambiguity"
+    },
+    "difficulty": 5,
+    "tags": ["resource-allocation", "uncertainty", "judgment"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time you received critical feedback on your product work. How did you respond?",
+    "follow_up_hint": "Probe for the specific action taken after feedback, not just acknowledgement",
+    "rubric": {
+      "clarity": "Describes feedback specifics, not vague praise-criticism",
+      "depth": "Concrete changes made in response",
+      "structure": "Listening → accepting → acting arc",
+      "relevance": "Shows coachability and growth mindset"
+    },
+    "difficulty": 2,
+    "tags": ["feedback", "growth-mindset", "coachability"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you had to learn a new domain or market quickly to make a product decision. How did you do it?",
+    "follow_up_hint": "Ask specifically how they validated their newly acquired knowledge before acting on it",
+    "rubric": {
+      "clarity": "Describes the domain and why speed was important",
+      "depth": "Specific learning methods: user interviews, research, SME conversations",
+      "structure": "Rapid learning process is explicit",
+      "relevance": "Shows intellectual curiosity and structured learning"
+    },
+    "difficulty": 3,
+    "tags": ["learning-agility", "domain-knowledge", "research"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Describe how you have used A/B testing or experimentation to drive a significant product decision.",
+    "follow_up_hint": "Ask about sample sizes, statistical significance, and what they would have done if results were inconclusive",
+    "rubric": {
+      "clarity": "Hypothesis and test design are clearly articulated",
+      "depth": "Discusses statistical rigor and what metrics mattered",
+      "structure": "Clear hypothesis → test → result → decision flow",
+      "relevance": "Demonstrates scientific approach to product decisions"
+    },
+    "difficulty": 4,
+    "tags": ["a-b-testing", "experimentation", "metrics"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you collaborated with engineers to solve a technical constraint that was limiting your product.",
+    "follow_up_hint": "Ask how they translated product needs into technical requirements the engineers could work with",
+    "rubric": {
+      "clarity": "Identifies the technical constraint and its product impact",
+      "depth": "Shows partnership, not just delegation",
+      "structure": "Problem → collaboration → resolution arc",
+      "relevance": "Demonstrates technical empathy and cross-functional collaboration"
+    },
+    "difficulty": 3,
+    "tags": ["engineering-collaboration", "technical-empathy", "cross-functional"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about a time you drove a significant improvement in a key product metric. Walk me through what you did.",
+    "follow_up_hint": "Push for the specific playbook used: what levers they pulled and what they tried that did not work",
+    "rubric": {
+      "clarity": "Metric is named, baseline and improvement are quantified",
+      "depth": "Multiple initiatives tried, iteration shown",
+      "structure": "Clear goal → hypothesis → experiment → result loop",
+      "relevance": "Demonstrates metric ownership and outcome-driven work"
+    },
+    "difficulty": 5,
+    "tags": ["metrics", "growth", "outcome-driven"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "How would you improve Instagram's Reels feature to increase creator retention?",
+    "follow_up_hint": "Ask how they would measure success and which user segment to focus on first",
+    "rubric": {
+      "clarity": "Frames the problem with a specific user segment and metric",
+      "depth": "Generates multiple solution ideas grounded in user pain points",
+      "structure": "User → Pain → Solution → Metric framework visible",
+      "relevance": "Solutions are realistic and differentiated from existing features"
+    },
+    "difficulty": 3,
+    "tags": ["product-improvement", "creator-economy", "retention"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "You are a PM at Spotify. How would you design a feature to help new users discover music they love faster?",
+    "follow_up_hint": "Ask what data signals they would use and how they would avoid the cold-start problem",
+    "rubric": {
+      "clarity": "Defines 'new user' and what 'discover faster' means in measurable terms",
+      "depth": "Considers onboarding data, implicit vs explicit signals",
+      "structure": "Problem space → solution space → success metrics",
+      "relevance": "Solution is feasible and directly addresses the cold-start problem"
+    },
+    "difficulty": 3,
+    "tags": ["onboarding", "personalization", "music-discovery"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "What metric would you use to measure the success of Google Maps' offline mode feature?",
+    "follow_up_hint": "Push them to distinguish primary from secondary metrics and address potential metric gaming",
+    "rubric": {
+      "clarity": "Identifies the core value proposition of offline mode",
+      "depth": "Distinguishes engagement, retention, and satisfaction metrics",
+      "structure": "North star metric + guardrails clearly defined",
+      "relevance": "Metrics are actionable and measurable"
+    },
+    "difficulty": 3,
+    "tags": ["metrics", "product-success", "north-star"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "You are a PM at LinkedIn. LinkedIn has noticed that connection request acceptance rates have dropped 20% in the past quarter. How would you diagnose and address this?",
+    "follow_up_hint": "Ask how they would break down the drop by user segment, geography, or device before jumping to solutions",
+    "rubric": {
+      "clarity": "Clearly defines what a 20% drop means and possible root causes",
+      "depth": "Systematic diagnosis framework before jumping to solutions",
+      "structure": "Diagnose → Segment → Hypothesize → Test → Fix",
+      "relevance": "Addresses both spam/quality issues and genuine network value issues"
+    },
+    "difficulty": 4,
+    "tags": ["metric-drop", "root-cause-analysis", "growth"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "Design a feature for Amazon Prime Video to help users decide what to watch when they're overwhelmed by choice.",
+    "follow_up_hint": "Ask how they would handle the tension between exploration (new content) and exploitation (familiar genres)",
+    "rubric": {
+      "clarity": "Names the specific user pain: decision fatigue / choice overload",
+      "depth": "Proposes concrete feature with interaction design considerations",
+      "structure": "User need → Feature concept → Success metrics → Risks",
+      "relevance": "Addresses the real problem, not just another recommendation algorithm"
+    },
+    "difficulty": 4,
+    "tags": ["recommendation", "streaming", "decision-fatigue"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "If you were a PM at Uber, how would you prioritize safety features vs. growth features for the next quarter?",
+    "follow_up_hint": "Push for a framework and how they would handle safety-growth tradeoffs numerically",
+    "rubric": {
+      "clarity": "Acknowledges the fundamental tension between safety and growth",
+      "depth": "Uses a principled framework, not gut feeling",
+      "structure": "Framework is explicit and criteria are named",
+      "relevance": "Shows moral clarity: safety is a constraint, not a choice"
+    },
+    "difficulty": 4,
+    "tags": ["prioritization", "safety", "ethics"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "How would you launch a new feature on WhatsApp to small business owners in India?",
+    "follow_up_hint": "Ask about go-to-market approach, onboarding strategy, and what success looks like at 30/90/180 days",
+    "rubric": {
+      "clarity": "Understands the user segment: small business owners in India specifically",
+      "depth": "Considers India-specific constraints: data costs, device spectrum, trust",
+      "structure": "GTM strategy has clear phases",
+      "relevance": "Culturally informed, not a generic launch plan"
+    },
+    "difficulty": 4,
+    "tags": ["gtm", "india-market", "small-business"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "Slack has seen a 15% drop in daily active messages sent per user over the past 6 months. What is your investigation plan?",
+    "follow_up_hint": "Ask them to separate signal from noise: is this a product problem, a market problem, or a measurement problem?",
+    "rubric": {
+      "clarity": "Questions whether the metric drop is bad or neutral before diagnosing",
+      "depth": "Multi-hypothesis framework: product, competition, seasonality, measurement",
+      "structure": "Systematic elimination of hypotheses",
+      "relevance": "Connects DAU metric to business impact and user value"
+    },
+    "difficulty": 5,
+    "tags": ["metric-drop", "diagnosis", "messaging"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "You're a PM at a fintech startup. Design the onboarding flow for a first-time investor aged 22–30 who has never invested before.",
+    "follow_up_hint": "Ask how they handle the trust problem: why should a 25-year-old give a new app access to their bank account?",
+    "rubric": {
+      "clarity": "Defines the user's fears, motivations, and knowledge level",
+      "depth": "Onboarding flow has specific steps with intent behind each",
+      "structure": "Emotional journey mapped alongside functional steps",
+      "relevance": "Addresses trust, simplicity, and first-win mechanics"
+    },
+    "difficulty": 4,
+    "tags": ["onboarding", "fintech", "first-time-investor"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "How would you measure the success of a new in-app payment feature for a food delivery app like Zomato?",
+    "follow_up_hint": "Ask how they separate payment feature success from order volume fluctuations",
+    "rubric": {
+      "clarity": "Identifies the specific value the payment feature adds",
+      "depth": "Funnel metrics, conversion rates, and trust signals covered",
+      "structure": "Input metrics vs output metrics distinguished",
+      "relevance": "Metrics are actionable by the PM, not just business-level outcomes"
+    },
+    "difficulty": 3,
+    "tags": ["payments", "metrics", "food-delivery"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "You are a PM at Notion. You notice that 60% of new users never invite a teammate within their first 30 days. How do you solve this?",
+    "follow_up_hint": "Ask how they distinguish users who are solo users by choice vs. those who want to collaborate but can't figure it out",
+    "rubric": {
+      "clarity": "Identifies the virality loop being broken and its business impact",
+      "depth": "Segments users before proposing solutions",
+      "structure": "Problem → Segment → Root cause → Solution → Measure",
+      "relevance": "Solutions are targeted, not spray-and-pray"
+    },
+    "difficulty": 4,
+    "tags": ["virality", "collaboration", "activation"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "If you were a PM at YouTube, what would be your approach to reducing misinformation without harming creator revenue?",
+    "follow_up_hint": "Ask how they would define 'misinformation' operationally and what the appeals process would look like",
+    "rubric": {
+      "clarity": "Acknowledges the tension: free speech, monetization, platform responsibility",
+      "depth": "Graduated approach: labels → demotion → demonetize → remove",
+      "structure": "Principled framework with clear decision criteria",
+      "relevance": "Considers both creator and viewer perspectives"
+    },
+    "difficulty": 4,
+    "tags": ["trust-safety", "content-moderation", "creator-economy"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "Design a B2B SaaS analytics dashboard for a marketing team at a mid-size e-commerce company. What are the most important metrics to show and why?",
+    "follow_up_hint": "Ask how they decide what NOT to show — avoiding information overload is as important as showing the right data",
+    "rubric": {
+      "clarity": "Defines who uses the dashboard and what decisions it drives",
+      "depth": "Metric selection is tied to user job-to-be-done, not just what is available",
+      "structure": "Hierarchy of metrics: primary → secondary → diagnostic",
+      "relevance": "Dashboard is actionable, not just informational"
+    },
+    "difficulty": 4,
+    "tags": ["b2b", "analytics", "dashboard-design"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "How would you decide whether to build a feature in-house versus buying a third-party solution?",
+    "follow_up_hint": "Ask what factors would change their recommendation for a startup vs. an enterprise",
+    "rubric": {
+      "clarity": "Frames the build-vs-buy tradeoff clearly",
+      "depth": "Covers: core competency, time-to-market, cost, data ownership, lock-in",
+      "structure": "Decision criteria are explicit and weighted",
+      "relevance": "Applies framework to a realistic example"
+    },
+    "difficulty": 3,
+    "tags": ["build-vs-buy", "strategy", "decision-making"]
+  },
+  {
+    "role": "product_manager",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "You are a PM at a healthcare startup. How would you approach launching a medication reminder feature for elderly patients, given strong privacy concerns?",
+    "follow_up_hint": "Ask how they handle the proxy user problem: family members or caregivers who may configure the feature",
+    "rubric": {
+      "clarity": "Identifies privacy as a hard constraint, not just a concern",
+      "depth": "Considers regulatory (HIPAA), UX accessibility, and caregiver dynamics",
+      "structure": "Privacy-by-design approach is explicit",
+      "relevance": "Solutions are age-appropriate and trust-building"
+    },
+    "difficulty": 5,
+    "tags": ["healthcare", "privacy", "elderly-users"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you had to debug a difficult production issue. What was your approach?",
+    "follow_up_hint": "Ask what tools they used and whether they added monitoring to prevent recurrence",
+    "rubric": {
+      "clarity": "Describes the issue and its user/business impact clearly",
+      "depth": "Methodical debugging approach with specific steps",
+      "structure": "Issue → Investigation → Fix → Prevention arc",
+      "relevance": "Shows systematic thinking, not random trial-and-error"
+    },
+    "difficulty": 3,
+    "tags": ["debugging", "production", "problem-solving"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time you had to refactor a large, messy codebase. How did you approach it without breaking things?",
+    "follow_up_hint": "Ask about the testing strategy and how they convinced the team to allocate time for refactoring",
+    "rubric": {
+      "clarity": "Identifies why the code was problematic and the risk of refactoring",
+      "depth": "Incremental refactoring strategy with test coverage",
+      "structure": "Plan → test → refactor → verify cycle",
+      "relevance": "Shows engineering discipline, not just code aesthetics"
+    },
+    "difficulty": 3,
+    "tags": ["refactoring", "code-quality", "testing"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you disagreed with a technical decision made by your team. How did you handle it?",
+    "follow_up_hint": "Ask what they did after the decision was made and they still disagreed",
+    "rubric": {
+      "clarity": "Explains the technical disagreement with specificity",
+      "depth": "Shows they raised concerns with evidence, not just opinions",
+      "structure": "Disagree → advocate → commit arc",
+      "relevance": "Balances technical conviction with team collaboration"
+    },
+    "difficulty": 3,
+    "tags": ["technical-disagreement", "collaboration", "engineering-culture"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Give me an example of a time you had to learn a new technology quickly to deliver a project. How did you approach it?",
+    "follow_up_hint": "Ask what they did when they got stuck and how they verified they were learning correctly",
+    "rubric": {
+      "clarity": "Explains the technology and why the learning was urgent",
+      "depth": "Specific learning strategies used, not just 'I read the docs'",
+      "structure": "Learning strategy with feedback loops",
+      "relevance": "Shows learning agility and self-sufficiency"
+    },
+    "difficulty": 2,
+    "tags": ["learning-agility", "new-technology", "self-directed-learning"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you improved the performance of a system or application significantly. What did you do?",
+    "follow_up_hint": "Ask for specific metrics: before and after numbers and how they identified the bottleneck",
+    "rubric": {
+      "clarity": "Quantifies the performance problem and the improvement achieved",
+      "depth": "Profiling approach to find root cause, not guessing",
+      "structure": "Measure → Profile → Fix → Verify loop",
+      "relevance": "Shows engineering rigor, not just optimization instinct"
+    },
+    "difficulty": 3,
+    "tags": ["performance", "optimization", "profiling"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time when you had to work with a very tight deadline. How did you manage your work and the quality of the code?",
+    "follow_up_hint": "Ask what technical debt was incurred and whether they went back to address it",
+    "rubric": {
+      "clarity": "Describes the deadline and the stakes",
+      "depth": "Conscious tradeoff between speed and quality, with a plan to address debt",
+      "structure": "Prioritization under pressure is systematic, not reactive",
+      "relevance": "Shows responsible engineering under constraint"
+    },
+    "difficulty": 3,
+    "tags": ["deadlines", "technical-debt", "time-management"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about the most technically complex system you have designed or contributed to. What made it complex and how did you manage that complexity?",
+    "follow_up_hint": "Ask about the failure modes they anticipated and the tradeoffs they made in the architecture",
+    "rubric": {
+      "clarity": "Articulates sources of complexity: scale, distributed systems, data, etc.",
+      "depth": "Design decisions are explained with tradeoff reasoning",
+      "structure": "System context → design choices → outcome",
+      "relevance": "Demonstrates architectural thinking, not just implementation"
+    },
+    "difficulty": 5,
+    "tags": ["system-design", "architecture", "complexity"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Describe how you have approached building a feature with high reliability requirements. What practices did you follow?",
+    "follow_up_hint": "Ask about how they handled on-call responsibilities and what their incident response looked like",
+    "rubric": {
+      "clarity": "Defines what 'high reliability' means in this context (SLAs, uptime)",
+      "depth": "Testing pyramid, monitoring, circuit breakers, graceful degradation",
+      "structure": "Build for failure philosophy is clear",
+      "relevance": "Shows production engineering mindset, not just feature shipping"
+    },
+    "difficulty": 4,
+    "tags": ["reliability", "sre", "testing"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about a time you led the adoption of a new engineering practice or standard in your team. How did you get everyone on board?",
+    "follow_up_hint": "Ask how they handled team members who were resistant or had valid objections to the change",
+    "rubric": {
+      "clarity": "Identifies the problem the new practice was solving",
+      "depth": "Shows a change management approach: small wins, showing value, not just mandating",
+      "structure": "Problem → pilot → feedback → scale",
+      "relevance": "Demonstrates technical leadership beyond individual contribution"
+    },
+    "difficulty": 4,
+    "tags": ["engineering-culture", "technical-leadership", "change-management"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time your code caused an incident. How did you respond and what did you change afterward?",
+    "follow_up_hint": "Ask about the post-mortem process and how they ensured the same mistake couldn't happen again",
+    "rubric": {
+      "clarity": "Takes clear ownership without excessive self-blame",
+      "depth": "Root cause analysis is thorough, with systemic fixes, not just personal fixes",
+      "structure": "Incident → response → root cause → prevention",
+      "relevance": "Shows psychological safety and blameless engineering culture understanding"
+    },
+    "difficulty": 3,
+    "tags": ["incident", "ownership", "post-mortem"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Give me an example of when you had to write code that other developers would maintain long-term. What choices did you make?",
+    "follow_up_hint": "Ask how they validated that the code was actually maintainable, not just that they thought it was",
+    "rubric": {
+      "clarity": "Identifies who the future maintainers are and their knowledge level",
+      "depth": "Specific choices: naming, abstraction level, documentation, tests",
+      "structure": "Design for maintainability is intentional, not accidental",
+      "relevance": "Shows engineering empathy and long-term thinking"
+    },
+    "difficulty": 3,
+    "tags": ["code-quality", "maintainability", "engineering-craft"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about a cross-team project where you had to work with engineers from other domains. What were the challenges?",
+    "follow_up_hint": "Ask about interface design decisions and how they handled diverging technical opinions across teams",
+    "rubric": {
+      "clarity": "Identifies the technical coordination challenge clearly",
+      "depth": "Shows API/contract design, integration testing, and communication patterns",
+      "structure": "Coordination mechanisms are explicit",
+      "relevance": "Demonstrates cross-functional engineering collaboration skills"
+    },
+    "difficulty": 4,
+    "tags": ["cross-team", "api-design", "integration"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Describe a time you significantly improved your team's development velocity. What changes did you make?",
+    "follow_up_hint": "Ask how they measured velocity before and after and what the ROI of the improvements was",
+    "rubric": {
+      "clarity": "Identifies specific bottlenecks in the development process",
+      "depth": "Process improvements: CI/CD, tooling, testing, review practices",
+      "structure": "Measure → identify → improve → measure again",
+      "relevance": "Shows productivity engineering mindset beyond feature work"
+    },
+    "difficulty": 4,
+    "tags": ["developer-productivity", "ci-cd", "engineering-efficiency"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you had to work with a legacy codebase. How did you navigate it safely?",
+    "follow_up_hint": "Ask how they built confidence to make changes when there were no tests",
+    "rubric": {
+      "clarity": "Describes the specific challenges of the legacy code",
+      "depth": "Characterization tests, small incremental changes, documentation",
+      "structure": "Understand → test → change → verify",
+      "relevance": "Shows pragmatic approach to legacy code"
+    },
+    "difficulty": 3,
+    "tags": ["legacy-code", "refactoring", "risk-management"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time you received a code review with a lot of critical feedback. How did you respond?",
+    "follow_up_hint": "Ask whether they pushed back on any feedback and how they decided which comments to address vs. discuss",
+    "rubric": {
+      "clarity": "Describes the nature of the critical feedback without dismissing it",
+      "depth": "Shows intellectual humility and selective acceptance of feedback",
+      "structure": "Receive → evaluate → respond → improve",
+      "relevance": "Demonstrates healthy code review culture understanding"
+    },
+    "difficulty": 2,
+    "tags": ["code-review", "feedback", "engineering-culture"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "Explain the difference between a process and a thread, and when you would use each.",
+    "follow_up_hint": "Ask about shared memory, synchronization challenges, and how Python's GIL changes this tradeoff",
+    "rubric": {
+      "clarity": "Defines both terms accurately with memory model context",
+      "depth": "Discusses overhead, isolation, communication, and language-specific nuances",
+      "structure": "Comparison is structured, not just definitions",
+      "relevance": "Applies to real-world concurrency design decisions"
+    },
+    "difficulty": 3,
+    "tags": ["concurrency", "os-fundamentals", "processes-threads"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "What is the difference between SQL and NoSQL databases? When would you choose one over the other?",
+    "follow_up_hint": "Ask about consistency vs. availability tradeoffs and the CAP theorem",
+    "rubric": {
+      "clarity": "Defines both categories accurately without oversimplifying",
+      "depth": "ACID vs. BASE, schema flexibility, horizontal scaling trade-offs",
+      "structure": "Decision framework for choosing based on use case",
+      "relevance": "Uses realistic examples to justify choice"
+    },
+    "difficulty": 3,
+    "tags": ["databases", "sql", "nosql"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "Explain REST vs. GraphQL. What are the key trade-offs and when would you choose GraphQL?",
+    "follow_up_hint": "Ask about over-fetching, N+1 problems in GraphQL, and how to handle caching",
+    "rubric": {
+      "clarity": "Correct understanding of both paradigms",
+      "depth": "Over/under-fetching, versioning, introspection, N+1 query problem",
+      "structure": "Trade-off analysis is explicit",
+      "relevance": "Uses concrete use cases to justify the choice"
+    },
+    "difficulty": 3,
+    "tags": ["api-design", "rest", "graphql"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "What is the event loop in JavaScript (or Python asyncio) and how does it relate to async/await?",
+    "follow_up_hint": "Ask about the difference between I/O-bound and CPU-bound tasks and which async helps with",
+    "rubric": {
+      "clarity": "Accurately describes single-threaded event loop mechanics",
+      "depth": "Microtask queue, macrotask queue, blocking vs. non-blocking I/O",
+      "structure": "Conceptual model leads to practical implications",
+      "relevance": "Connects theory to real async programming patterns"
+    },
+    "difficulty": 4,
+    "tags": ["async", "event-loop", "concurrency"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "Describe the process of what happens from when a user types a URL in their browser to when the page is fully loaded.",
+    "follow_up_hint": "Ask them to go deeper on any one step: DNS, TCP handshake, HTTP/2 multiplexing, or browser rendering pipeline",
+    "rubric": {
+      "clarity": "Covers the full pipeline: DNS, TCP, TLS, HTTP, rendering",
+      "depth": "Key steps explained with enough detail to be useful",
+      "structure": "Sequential flow is correct",
+      "relevance": "Can identify where performance improvements could be made"
+    },
+    "difficulty": 3,
+    "tags": ["networking", "browser", "http"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "mid",
+    "question_text": "How would you design a rate limiter for an API that serves 10 million requests per day? Walk me through the data structure and algorithm.",
+    "follow_up_hint": "Ask about distributed rate limiting across multiple servers and the sliding window vs. token bucket tradeoff",
+    "rubric": {
+      "clarity": "Identifies the constraints and what type of limiting (per user, per IP, global)",
+      "depth": "Compares algorithms: fixed window, sliding window, token bucket, leaky bucket",
+      "structure": "Algorithm choice is justified with tradeoffs",
+      "relevance": "Considers distributed environment, not just single server"
+    },
+    "difficulty": 5,
+    "tags": ["system-design", "rate-limiting", "algorithms"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "mid",
+    "question_text": "Explain how you would implement optimistic concurrency control in a web application. When is it better than pessimistic locking?",
+    "follow_up_hint": "Ask about conflict resolution strategies and how the client should handle a version conflict error",
+    "rubric": {
+      "clarity": "Correct definition of optimistic vs. pessimistic concurrency",
+      "depth": "Version token approach, HTTP ETags, database-level implementation",
+      "structure": "Use case comparison is clear",
+      "relevance": "Applied to realistic web application scenario"
+    },
+    "difficulty": 4,
+    "tags": ["concurrency", "databases", "web-applications"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "mid",
+    "question_text": "How would you design a notification system that needs to send millions of notifications daily with at-least-once delivery guarantees?",
+    "follow_up_hint": "Ask about idempotency keys, dead letter queues, and how they handle notification deduplication on the client side",
+    "rubric": {
+      "clarity": "Identifies the core challenge: scale + delivery guarantees",
+      "depth": "Message queue, retry logic, idempotency, observability",
+      "structure": "Architecture has clear components with explicit responsibilities",
+      "relevance": "At-least-once semantics are handled correctly"
+    },
+    "difficulty": 5,
+    "tags": ["system-design", "messaging", "notifications"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "Explain what database indexing is. How does a B-tree index work at a high level, and when would you avoid indexing a column?",
+    "follow_up_hint": "Ask about the difference between a B-tree and a hash index, and when each is appropriate",
+    "rubric": {
+      "clarity": "Correct mental model of indexing as a sorted data structure",
+      "depth": "B-tree traversal, write overhead, index selectivity, composite indexes",
+      "structure": "Balanced coverage of when to add and not add indexes",
+      "relevance": "Applied to real query optimization scenarios"
+    },
+    "difficulty": 4,
+    "tags": ["databases", "indexing", "performance"]
+  },
+  {
+    "role": "software_engineer",
+    "interview_type": "technical",
+    "level": "mid",
+    "question_text": "How would you implement a distributed cache for a high-traffic web application? What are the main failure scenarios?",
+    "follow_up_hint": "Ask about cache stampede / thundering herd problem and how to mitigate it",
+    "rubric": {
+      "clarity": "Identifies what is being cached and the access patterns",
+      "depth": "Cache-aside vs. write-through vs. write-behind, eviction policies, replication",
+      "structure": "Covers happy path + failure modes + mitigation",
+      "relevance": "Cache stampede / thundering herd addressed"
+    },
+    "difficulty": 5,
+    "tags": ["caching", "distributed-systems", "redis"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you found an unexpected insight in a dataset. How did you validate it and communicate it to stakeholders?",
+    "follow_up_hint": "Ask how they distinguished a genuine insight from a statistical artifact",
+    "rubric": {
+      "clarity": "Describes the dataset and why the insight was unexpected",
+      "depth": "Validation methodology: sanity checks, segmentation, confirmation with other data",
+      "structure": "Discover → validate → communicate arc",
+      "relevance": "Demonstrates analytical rigor and communication skills"
+    },
+    "difficulty": 3,
+    "tags": ["insights", "data-validation", "communication"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time you had to clean and prepare a messy dataset for analysis. What challenges did you face?",
+    "follow_up_hint": "Ask about decisions made on missing values and how they documented those decisions for reproducibility",
+    "rubric": {
+      "clarity": "Identifies specific types of data quality issues",
+      "depth": "Systematic approach to missing values, outliers, inconsistencies",
+      "structure": "Profile → identify issues → clean → validate flow",
+      "relevance": "Shows awareness that cleaning decisions affect analytical conclusions"
+    },
+    "difficulty": 2,
+    "tags": ["data-cleaning", "data-quality", "etl"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time your analysis influenced a key business decision. What was the analysis and what decision did it drive?",
+    "follow_up_hint": "Ask whether the decision turned out to be correct and how they measured the outcome",
+    "rubric": {
+      "clarity": "Clearly links the analysis to the specific decision made",
+      "depth": "Shows both the analysis and the business outcome",
+      "structure": "Analysis → recommendation → decision → outcome arc",
+      "relevance": "Demonstrates business impact orientation, not just technical skill"
+    },
+    "difficulty": 3,
+    "tags": ["business-impact", "decision-making", "analytics"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Describe a time you had to present complex analysis to a non-technical audience. How did you tailor your communication?",
+    "follow_up_hint": "Ask about questions or objections they received and how they handled them",
+    "rubric": {
+      "clarity": "Identifies the audience's technical level and what they needed to know",
+      "depth": "Specific choices in visualization, language, and narrative structure",
+      "structure": "Audience-first communication design",
+      "relevance": "Shows ability to translate data into business language"
+    },
+    "difficulty": 3,
+    "tags": ["communication", "data-visualization", "stakeholder-management"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you caught an error in your own analysis before it reached stakeholders. What was the error and how did you find it?",
+    "follow_up_hint": "Ask what processes they put in place afterward to prevent similar errors",
+    "rubric": {
+      "clarity": "Honestly describes what the error was without minimizing it",
+      "depth": "Self-review process: sanity checks, directional validation, peer review",
+      "structure": "Find → assess impact → fix → prevent",
+      "relevance": "Demonstrates analytical quality consciousness"
+    },
+    "difficulty": 3,
+    "tags": ["quality-control", "analytical-rigor", "error-prevention"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Describe a time you designed and built a dashboard or reporting system from scratch. What were the key design decisions?",
+    "follow_up_hint": "Ask about how they maintained the dashboard over time and handled requests for new metrics",
+    "rubric": {
+      "clarity": "Identifies who the dashboard serves and what decisions it enables",
+      "depth": "Metric selection, refresh frequency, audience-appropriate visualizations",
+      "structure": "User need → metric design → technical implementation → iteration",
+      "relevance": "Dashboard design is user-centered, not data-centered"
+    },
+    "difficulty": 4,
+    "tags": ["dashboard-design", "reporting", "data-visualization"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about a time you used A/B testing or statistical experimentation to answer a business question. Walk me through your methodology.",
+    "follow_up_hint": "Ask about minimum detectable effect size, power analysis, and how they handled multiple testing corrections",
+    "rubric": {
+      "clarity": "Hypothesis is well-formed and tied to a business question",
+      "depth": "Sample size calculation, randomization, significance threshold decisions",
+      "structure": "Hypothesis → design → run → analyze → conclude",
+      "relevance": "Shows statistical rigor appropriate to the business stakes"
+    },
+    "difficulty": 4,
+    "tags": ["a-b-testing", "statistics", "experimentation"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time you had to work with incomplete or ambiguous data. How did you handle the uncertainty in your analysis?",
+    "follow_up_hint": "Ask how they communicated the uncertainty to business stakeholders without undermining confidence in the analysis",
+    "rubric": {
+      "clarity": "Identifies the specific type of incompleteness or ambiguity",
+      "depth": "Sensitivity analysis, confidence intervals, clear assumptions stated",
+      "structure": "Acknowledge → bound → communicate uncertainty",
+      "relevance": "Shows intellectual honesty and analytical maturity"
+    },
+    "difficulty": 3,
+    "tags": ["data-quality", "uncertainty", "analytical-honesty"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "Write a SQL query to find the top 3 customers by total purchase amount in each country for the past 12 months.",
+    "follow_up_hint": "Ask how they would handle ties in the top 3 and whether the query would change if they needed the top 3 per month",
+    "rubric": {
+      "clarity": "Correctly identifies the need for window functions or subquery approach",
+      "depth": "ROW_NUMBER() or DENSE_RANK() with PARTITION BY, date filtering, aggregation",
+      "structure": "Query is readable with proper aliasing and formatting",
+      "relevance": "Handles edge cases: ties, nulls, empty countries"
+    },
+    "difficulty": 4,
+    "tags": ["sql", "window-functions", "ranking"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "You have a table of user events with columns: user_id, event_type, and event_timestamp. Write a SQL query to find users who completed a 'purchase' within 7 days of a 'signup' event.",
+    "follow_up_hint": "Ask how they would optimize the query if the table has 1 billion rows and what index they would create",
+    "rubric": {
+      "clarity": "Correct self-join or window function approach to compare timestamps",
+      "depth": "Handles users with multiple purchases, edge case of same-day signup and purchase",
+      "structure": "Query is correct and reasonably efficient",
+      "relevance": "Demonstrates funnel analysis thinking"
+    },
+    "difficulty": 4,
+    "tags": ["sql", "funnel-analysis", "self-join"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "technical",
+    "level": "mid",
+    "question_text": "Explain the difference between correlation and causation. Give a real example of each and explain how you would attempt to establish causation from observational data.",
+    "follow_up_hint": "Ask about confounding variables and whether an A/B test is always better than observational analysis",
+    "rubric": {
+      "clarity": "Clear, correct definitions with concrete examples",
+      "depth": "Confounders, instrumental variables, difference-in-differences mentioned",
+      "structure": "Observational → quasi-experimental → experimental hierarchy",
+      "relevance": "Applies to analytical work, not just textbook definitions"
+    },
+    "difficulty": 4,
+    "tags": ["statistics", "causation", "research-design"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "You have a dataset with a column that has 30% missing values. Walk me through how you would decide what to do with those missing values.",
+    "follow_up_hint": "Ask about the difference between MCAR, MAR, and MNAR and how each changes their handling strategy",
+    "rubric": {
+      "clarity": "Recognizes that 'just delete' or 'impute with mean' is not the only answer",
+      "depth": "MCAR/MAR/MNAR framework or equivalent reasoning",
+      "structure": "Understand mechanism → choose strategy → validate",
+      "relevance": "Demonstrates statistical literacy around missing data"
+    },
+    "difficulty": 3,
+    "tags": ["missing-data", "data-cleaning", "statistics"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "technical",
+    "level": "mid",
+    "question_text": "A product manager asks you to analyze why DAU (daily active users) dropped 15% last week. What is your investigation plan?",
+    "follow_up_hint": "Ask how they would separate a real product issue from an instrumentation bug or data pipeline failure",
+    "rubric": {
+      "clarity": "First checks for data pipeline / instrumentation issues before analyzing product",
+      "depth": "Segmentation: platform, geography, cohort, feature area",
+      "structure": "Systematic funnel-down approach, not random exploration",
+      "relevance": "Distinguishes data quality issues from real product issues"
+    },
+    "difficulty": 4,
+    "tags": ["root-cause-analysis", "metric-investigation", "dau"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "technical",
+    "level": "entry",
+    "question_text": "Explain what a cohort analysis is and give an example of how it would be used in a subscription business.",
+    "follow_up_hint": "Ask how they would visualize the cohort data and what patterns indicate healthy vs. unhealthy retention",
+    "rubric": {
+      "clarity": "Correct definition of cohort and what it measures",
+      "depth": "Concrete subscription example: D1/D7/D30 retention, revenue per cohort",
+      "structure": "Concept → application → visualization → interpretation",
+      "relevance": "Connects cohort analysis to business decisions"
+    },
+    "difficulty": 3,
+    "tags": ["cohort-analysis", "retention", "subscription"]
+  },
+  {
+    "role": "data_analyst",
+    "interview_type": "technical",
+    "level": "mid",
+    "question_text": "You are analyzing checkout conversion rates and notice they are significantly lower on mobile vs. desktop (12% vs. 31%). How would you determine whether this is a mobile UX problem or a different user intent problem?",
+    "follow_up_hint": "Ask what additional data they would request and what a controlled experiment would look like",
+    "rubric": {
+      "clarity": "Separates the UX hypothesis from the user intent hypothesis clearly",
+      "depth": "Session recordings, heatmaps, user surveys, funnel by device, checkout abandonment points",
+      "structure": "Multiple hypotheses tested systematically",
+      "relevance": "Analysis leads to actionable next steps for product team"
+    },
+    "difficulty": 4,
+    "tags": ["conversion-optimization", "mobile-analytics", "hypothesis-testing"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Tell me about a time you identified a business problem through data analysis that others had missed. How did you find it and what did you do with the insight?",
+    "follow_up_hint": "Ask why others had missed it and whether there was organizational resistance to the finding",
+    "rubric": {
+      "clarity": "Describes the business problem clearly, not just the data observation",
+      "depth": "Analytical method that found the problem, plus the organizational navigation",
+      "structure": "Find → validate → escalate → impact arc",
+      "relevance": "Demonstrates proactive analytical mindset beyond assigned work"
+    },
+    "difficulty": 3,
+    "tags": ["problem-identification", "business-analysis", "proactive"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a situation where you had to translate complex technical requirements into business language for senior stakeholders. How did you approach it?",
+    "follow_up_hint": "Ask how they handled questions that exposed gaps in their own technical understanding",
+    "rubric": {
+      "clarity": "Identifies who the stakeholders were and their knowledge level",
+      "depth": "Specific translation strategies used: analogies, impact quantification",
+      "structure": "Business value framing is prioritized over technical features",
+      "relevance": "Shows ability to be the bridge between technical and business teams"
+    },
+    "difficulty": 3,
+    "tags": ["communication", "stakeholder-management", "requirements"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about a time you led a requirements-gathering process for a significant project. How did you ensure you captured the right requirements?",
+    "follow_up_hint": "Ask how they handled scope creep and conflicting requirements from different stakeholders",
+    "rubric": {
+      "clarity": "Identifies the stakeholder group and what was being built",
+      "depth": "Elicitation techniques used: interviews, workshops, user stories, acceptance criteria",
+      "structure": "Requirements process is systematic, not ad-hoc",
+      "relevance": "Demonstrates professional BA practices"
+    },
+    "difficulty": 4,
+    "tags": ["requirements-gathering", "elicitation", "scope-management"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "behavioral",
+    "level": "entry",
+    "question_text": "Describe a time you had to build a business case for a project or initiative. How did you calculate the ROI?",
+    "follow_up_hint": "Ask what assumptions they made and how they stress-tested those assumptions",
+    "rubric": {
+      "clarity": "Business case components are clear: cost, benefit, risk, timeline",
+      "depth": "ROI calculation is explicit with named assumptions",
+      "structure": "Quantitative case with sensitivity analysis",
+      "relevance": "Shows ability to connect work to financial outcomes"
+    },
+    "difficulty": 3,
+    "tags": ["business-case", "roi", "financial-analysis"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "behavioral",
+    "level": "mid",
+    "question_text": "Tell me about a time a project you were working on was at risk of going over budget or timeline. How did you identify the risk and what did you do?",
+    "follow_up_hint": "Ask about the communication strategy to stakeholders and what trade-offs they proposed",
+    "rubric": {
+      "clarity": "Identifies the risk signals they observed early enough to act",
+      "depth": "Risk assessment and mitigation options presented with impact analysis",
+      "structure": "Identify → assess → communicate → mitigate",
+      "relevance": "Shows proactive project management alongside business analysis"
+    },
+    "difficulty": 4,
+    "tags": ["risk-management", "project-management", "stakeholder-communication"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "A retail company wants to reduce customer churn. Walk me through how you would analyze the problem and recommend solutions.",
+    "follow_up_hint": "Ask how they would segment churned customers to prioritize which segment to address first",
+    "rubric": {
+      "clarity": "Defines churn with a measurable threshold before analyzing",
+      "depth": "Churn drivers: price, product, service, competition, lifecycle",
+      "structure": "Define → segment → analyze drivers → recommend → measure",
+      "relevance": "Recommendations are evidence-based, not generic best practices"
+    },
+    "difficulty": 3,
+    "tags": ["churn-analysis", "retention", "customer-analytics"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "A logistics company wants to improve delivery route efficiency. How would you approach this as a business analyst?",
+    "follow_up_hint": "Ask how they would quantify the efficiency gain in dollar terms and what data they would need",
+    "rubric": {
+      "clarity": "Defines efficiency in measurable terms: cost per delivery, time, fuel",
+      "depth": "Data requirements, current state analysis, process mapping",
+      "structure": "Current state → gap analysis → solution → measurement",
+      "relevance": "Practical and grounded in logistics constraints"
+    },
+    "difficulty": 3,
+    "tags": ["operations", "process-improvement", "logistics"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "A bank wants to improve its mobile app NPS score from 32 to 55 within 12 months. How would you structure this initiative?",
+    "follow_up_hint": "Ask how they would identify which NPS drivers have the most impact and the fastest time-to-fix",
+    "rubric": {
+      "clarity": "Understands that NPS improvement requires identifying specific drivers",
+      "depth": "Driver analysis through verbatim feedback, journey mapping, competitive benchmarking",
+      "structure": "Measure → diagnose → prioritize → act → measure",
+      "relevance": "12-month roadmap is realistic and sequenced by impact vs. effort"
+    },
+    "difficulty": 4,
+    "tags": ["nps", "customer-satisfaction", "banking"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "product_sense",
+    "level": "mid",
+    "question_text": "You are working with an e-commerce company that wants to expand into a new geography. How would you structure the market entry analysis?",
+    "follow_up_hint": "Ask how they would assess the regulatory environment and what the minimum viable market size would need to be to justify entry",
+    "rubric": {
+      "clarity": "Identifies the dimensions of market entry: market size, competition, regulatory, operational",
+      "depth": "TAM/SAM/SOM analysis, competitive landscape, unit economics in new market",
+      "structure": "Systematic framework for market entry decision",
+      "relevance": "Analysis leads to a go/no-go recommendation with clear criteria"
+    },
+    "difficulty": 4,
+    "tags": ["market-entry", "strategic-analysis", "e-commerce"]
+  },
+  {
+    "role": "business_analyst",
+    "interview_type": "product_sense",
+    "level": "entry",
+    "question_text": "A SaaS company's free-to-paid conversion rate has dropped from 8% to 5% over the past quarter. How would you analyze this?",
+    "follow_up_hint": "Ask how they would determine whether this is a product problem, pricing problem, or a change in the quality of free-tier signups",
+    "rubric": {
+      "clarity": "Frames the conversion funnel and what changed in the quarter",
+      "depth": "Cohort segmentation, pricing sensitivity, feature wall analysis",
+      "structure": "Multi-hypothesis diagnosis before recommending action",
+      "relevance": "Distinguishes symptoms (metric drop) from causes (product/pricing/quality)"
+    },
+    "difficulty": 3,
+    "tags": ["saas-metrics", "conversion", "freemium"]
+  }
+]
